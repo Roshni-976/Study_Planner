@@ -1,6 +1,6 @@
 # Study Planner
 
-A command-line study planner built with [LangGraph](https://github.com/langchain-ai/langgraph) and Google Gemini. You describe your current skills and what you want to learn, and it works out your level (beginner, intermediate or advanced) and returns a study plan written for that level.
+A command-line study planner built with [LangGraph](https://github.com/langchain-ai/langgraph) and Google Gemini. Describe your current skills and what you want to learn, and it works out your level (beginner, intermediate or advanced) and returns a study plan written for that level.
 
 ## How it works
 
@@ -57,7 +57,7 @@ Type `exit` to quit.
 The model name, temperature, retries and timeout are set where `llm` is created in `main.py`. Change the model there if you want a different Gemini model.
 
 
-## Known limitations
+## Present limitations
 
 - Plans come from the model's own knowledge, so check resource links and course names before relying on them.
 - The three planner agents do not handle API errors yet, so a failed request can end the program.
